@@ -1,0 +1,12 @@
+# Shopify
+config/settings_data.json
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Node (if used)
+node_modules/
