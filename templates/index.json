@@ -1,0 +1,447 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_overlay_PHkFzA": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_MXUEBj": {
+          "type": "heading",
+          "settings": {
+            "title": "よってかっしゃい<br>やまのうち",
+            "heading_max_width": 15,
+            "title_size": 40,
+            "title_size_mobile": 26,
+            "use_h1": false
+          }
+        },
+        "text_xQPTTX": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>志賀高原の麓<br/>山ノ内町からの贈り物</strong></p>",
+            "enlarge_text": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_MXUEBj",
+        "text_xQPTTX"
+      ],
+      "custom_css": [],
+      "settings": {
+        "image": "shopify://shop_images/DSCF1503.jpg",
+        "height": "fixed",
+        "height_desktop": 600,
+        "height_mobile": 460,
+        "image_link": "",
+        "full_width": true,
+        "text_alignment": "bottom left",
+        "mobile_overlay_under": true,
+        "overlay_style": "full image-overlay--bg-shadow"
+      }
+    },
+    "16359276425da8ce46": {
+      "type": "slideshow",
+      "blocks": {
+        "16359276425da8ce46-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/DSCF1503.jpg",
+            "slide_link": "",
+            "subheading": "",
+            "title": "Slide heading",
+            "heading_max_width": 15,
+            "title_size": 84,
+            "title_size_mobile": 46,
+            "use_h1": false,
+            "text": "<p>And optional subtext</p>",
+            "enlarge_text": true,
+            "button_label_1": "Shop this",
+            "button_url_1": "",
+            "button_label_2": "Shop all",
+            "button_url_2": "",
+            "text_alignment": "center center"
+          }
+        },
+        "16359276425da8ce46-1": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "slide_link": "",
+            "subheading": "Tell your story",
+            "title": "Slide heading",
+            "heading_max_width": 15,
+            "title_size": 84,
+            "title_size_mobile": 46,
+            "use_h1": false,
+            "text": "<p>And optional subtext</p>",
+            "enlarge_text": true,
+            "button_label_1": "Shop this",
+            "button_url_1": "",
+            "button_label_2": "Shop all",
+            "button_url_2": "",
+            "text_alignment": "bottom left"
+          }
+        }
+      },
+      "block_order": [
+        "16359276425da8ce46-0",
+        "16359276425da8ce46-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "fixed",
+        "height_desktop": 600,
+        "height_mobile": 460,
+        "full_width": true,
+        "mobile_overlay_under": false,
+        "overlay_style": "full image-overlay--bg-shadow",
+        "transition": "slide-fade",
+        "navigation": "dots",
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "accessibility_info": ""
+      }
+    },
+    "1635927863703110df": {
+      "type": "rich-text",
+      "blocks": {
+        "1635927863703110df-1": {
+          "type": "heading",
+          "settings": {
+            "title": "",
+            "use_h1": false
+          }
+        },
+        "1635927863703110df-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>北信濃志賀高原の麓、山ノ内町。豪雪地帯の清流に育ち新鮮な山の幸をお届けします。</p>",
+            "enlarge_text": true
+          }
+        }
+      },
+      "block_order": [
+        "1635927863703110df-1",
+        "1635927863703110df-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "medium",
+        "text_alignment": "center",
+        "full_width": false,
+        "color_scheme": "default"
+      }
+    },
+    "163592870141219e2f": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "News",
+        "blog": "news",
+        "post_limit": 3,
+        "show_author": false,
+        "show_date": true,
+        "show_excerpts": true,
+        "crop_ratio": "1.0",
+        "color_scheme": "default"
+      }
+    },
+    "16359278676808bea5": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "RANKING",
+        "collection": "すべての商品",
+        "show_vendor": false,
+        "enable_carousel": false,
+        "grid": 3,
+        "rows": 1,
+        "color_scheme": "default",
+        "show_view_all": true,
+        "full_width": true
+      }
+    },
+    "16359278867b92de38": {
+      "type": "image-with-text",
+      "blocks": {
+        "64bcaa60-a78b-4408-9413-93788f2dd8b6": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Subheading"
+          }
+        },
+        "8963d659-f502-4f87-9a3f-d5c8c7f4bda5": {
+          "type": "heading",
+          "settings": {
+            "title": "Image with text",
+            "use_h1": false
+          }
+        },
+        "ae36be52-0e56-4829-ac5d-f47fd671d46b": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pair text with an image to give customers insight into your brand. Tell a story, explain a product detail, or describe a new promotion.</p>",
+            "enlarge_text": false
+          }
+        },
+        "2e5b8e45-d07b-473e-9562-15a4d3d196d5": {
+          "type": "button",
+          "settings": {
+            "button_label": "Button text",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "64bcaa60-a78b-4408-9413-93788f2dd8b6",
+        "8963d659-f502-4f87-9a3f-d5c8c7f4bda5",
+        "ae36be52-0e56-4829-ac5d-f47fd671d46b",
+        "2e5b8e45-d07b-473e-9562-15a4d3d196d5"
+      ],
+      "disabled": true,
+      "settings": {
+        "image_width": 700,
+        "image_link": "",
+        "image_position": "left",
+        "text_alignment": "left",
+        "color_scheme": "default"
+      }
+    },
+    "16359279164ff7d3f3": {
+      "type": "gallery",
+      "blocks": {
+        "16359279164ff7d3f3-0": {
+          "type": "media",
+          "settings": {
+            "enlarge_media": false,
+            "subheading": "",
+            "title": "Tell your story",
+            "button_label": "",
+            "link": "",
+            "text_alignment": "bottom left"
+          }
+        },
+        "16359279164ff7d3f3-1": {
+          "type": "media",
+          "settings": {
+            "enlarge_media": false,
+            "subheading": "Gallery",
+            "title": "Tell your story",
+            "button_label": "",
+            "link": "",
+            "text_alignment": "bottom left"
+          }
+        },
+        "16359279164ff7d3f3-2": {
+          "type": "media",
+          "settings": {
+            "enlarge_media": false,
+            "subheading": "Gallery",
+            "title": "Tell your story",
+            "button_label": "",
+            "link": "",
+            "text_alignment": "bottom left"
+          }
+        },
+        "474c4491-283d-4680-a37b-7b5a444e7e62": {
+          "type": "media",
+          "settings": {
+            "enlarge_media": false,
+            "subheading": "Gallery",
+            "title": "Tell your story",
+            "button_label": "",
+            "link": "",
+            "text_alignment": "bottom left"
+          }
+        }
+      },
+      "block_order": [
+        "16359279164ff7d3f3-0",
+        "16359279164ff7d3f3-1",
+        "16359279164ff7d3f3-2",
+        "474c4491-283d-4680-a37b-7b5a444e7e62"
+      ],
+      "disabled": true,
+      "settings": {
+        "grid_desktop": 2,
+        "grid_mobile": "1",
+        "height": "fixed",
+        "desktop_image_height": 460,
+        "mobile_image_height": 400,
+        "title_size": 30,
+        "title_size_mobile": 22,
+        "enable_margin": true,
+        "enable_row_spacing": true,
+        "full_width": false,
+        "color_scheme": "default",
+        "enable_carousel": true,
+        "overlay_style": "full",
+        "button_style": "primary"
+      }
+    },
+    "1635928580d75f81bf": {
+      "type": "featured-product",
+      "blocks": {
+        "1635928580d75f81bf-0": {
+          "type": "title",
+          "settings": {}
+        },
+        "1635928580d75f81bf-1": {
+          "type": "price",
+          "settings": {
+            "show_tax_and_shipping": false,
+            "enable_product_reviews_by_price": true
+          }
+        },
+        "1635928580d75f81bf-2": {
+          "type": "vendor",
+          "settings": {}
+        },
+        "1635928580d75f81bf-3": {
+          "type": "divider",
+          "settings": {}
+        },
+        "1635928580d75f81bf-4": {
+          "type": "variant-picker",
+          "settings": {
+            "show_single": false,
+            "selector_style": "listed",
+            "dynamic_availability": "show",
+            "enable_size_chart": false,
+            "size_chart_label": "Size guide",
+            "size_chart_variant": "Size",
+            "size_chart_page": ""
+          }
+        },
+        "1635928580d75f81bf-5": {
+          "type": "buy-buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "enable_payment_button": true,
+            "show_backorder_text": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "1635928580d75f81bf-6": {
+          "type": "description",
+          "settings": {
+            "show_in_tab": false,
+            "open_tab": false,
+            "icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "1635928580d75f81bf-0",
+        "1635928580d75f81bf-1",
+        "1635928580d75f81bf-2",
+        "1635928580d75f81bf-3",
+        "1635928580d75f81bf-4",
+        "1635928580d75f81bf-5",
+        "1635928580d75f81bf-6"
+      ],
+      "disabled": true,
+      "settings": {
+        "product": "",
+        "select_first_variant": true,
+        "inventory_transfers_enable": true,
+        "enable_sticky_columns": false,
+        "gallery_size": "medium",
+        "gallery_layout": "carousel-under",
+        "enable_zoom": true,
+        "show_alt_text": false,
+        "alt_text_icon": "",
+        "enable_video_autoplay": false,
+        "enable_video_looping": false,
+        "enable_media_grouping": false,
+        "media_grouping_option": "Color,Colour,Couleur,Farbe"
+      }
+    },
+    "1635928697c562053a": {
+      "type": "map",
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "color_scheme": "default",
+        "title": "<h4>道の駅北信州やまのうち<br/>（山ノ内町情報物産館）</h4>",
+        "address": "<p>〒381-0402<br/>長野県下高井郡山ノ内町佐野393-2</p><p>年中無休</p>",
+        "button": "地図で見る",
+        "show_pin": true,
+        "show_feature_image": true,
+        "feature_image": "shopify://shop_images/michinoeki.jpg",
+        "map_address": "〒381-0402 Nagano, 下高井郡山ノ内町佐野３９３−２",
+        "api_key": "REDACTED",
+        "map_type": "dynamic",
+        "map_style": "silver"
+      }
+    },
+    "163592857728b8bdc2": {
+      "type": "multi-column",
+      "blocks": {
+        "163592857728b8bdc2-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_media": false,
+            "title": "Add a title or tagline",
+            "text": "<p>Share blog posts, products, or promotions with your customers. Use this text to describe products, share details on availability and style, or as a space to display recent reviews or FAQs.</p>",
+            "button_label": "Optional button",
+            "link": ""
+          }
+        },
+        "163592857728b8bdc2-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_media": false,
+            "title": "Add a title or tagline",
+            "text": "<p>Share blog posts, products, or promotions with your customers. Use this text to describe products, share details on availability and style, or as a space to display recent reviews or FAQs.</p>",
+            "button_label": "Optional button",
+            "link": ""
+          }
+        },
+        "163592857728b8bdc2-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_media": false,
+            "title": "Add a title or tagline",
+            "text": "<p>Share blog posts, products, or promotions with your customers. Use this text to describe products, share details on availability and style, or as a space to display recent reviews or FAQs.</p>",
+            "button_label": "Optional button",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "163592857728b8bdc2-0",
+        "163592857728b8bdc2-1",
+        "163592857728b8bdc2-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Column",
+        "media_aspect_ratio": "s",
+        "media_width": 700,
+        "text_alignment": "center",
+        "button_style": "primary",
+        "color_scheme": "default"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_overlay_PHkFzA",
+    "16359276425da8ce46",
+    "1635927863703110df",
+    "163592870141219e2f",
+    "16359278676808bea5",
+    "16359278867b92de38",
+    "16359279164ff7d3f3",
+    "1635928580d75f81bf",
+    "1635928697c562053a",
+    "163592857728b8bdc2"
+  ]
+}
